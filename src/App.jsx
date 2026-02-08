@@ -17,7 +17,8 @@ function App() {
   style={{backgroundColor:color}}>
    </div>
 
-   <div className='bg-amber-200 flex flex-row flex-wrap justify-center items-center gap-7 h-16 '> 
+   <div className='bg-amber-200 flex flex-row flex-wrap justify-center items-center gap-7 h-16 bottom-0 fixed left-0 w-full
+ '> 
 
     <div>
 
@@ -31,7 +32,7 @@ Either: function reference or arrow function */ }
    </div>
 
     <div>
-   <button onClick={()=>{changeColor("deeppink")}} className='border-black  text-amber-50 bg-pink-600 rounded-md border-2 p-2'>Change to pink</button>
+   <button onClick={()=>setColor("deeppink")} className='border-black  text-amber-50 bg-pink-600 rounded-md border-2 p-2'>Change to pink</button>
    </div>  
 
     <div>
@@ -39,7 +40,7 @@ Either: function reference or arrow function */ }
    </div>    
 
    <div>
-   <button onClick={()=>{changeColor("orange")}} className='  text-amber-50 border-black  bg-orange-600 rounded-md border-2 p-2'>Change to orange</button>
+   <button onClick={()=>setColor("orange")} className='  text-amber-50 border-black  bg-orange-600 rounded-md border-2 p-2'>Change to orange</button>
    </div>
 
     <div>
